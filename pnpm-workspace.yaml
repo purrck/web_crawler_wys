@@ -1,0 +1,3 @@
+allowBuilds:
+  nodejieba: false
+  puppeteer: false
